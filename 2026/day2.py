@@ -14,11 +14,11 @@ indices = {"r": 0, "o": 1, "y": 2, "g": 3, "b": 4, "v": 5}
 longest_order = {"r": 0, "v": 1, "b": 2, "g": 3, "y": 4, "o": 5}
 
 def find_distance(waypoints: list[str]) -> int:
-    current_waypoint_idx, distance = 0, 0
+    current_idx, distance = 0, 0
     for next_waypoint in waypoints:
-        next_waypoint_idx = indices[next_waypoint]
-        distance += distances[current_waypoint_idx][next_waypoint_idx]
-        current_waypoint_idx = next_waypoint_idx
+        next_idx = indices[next_waypoint]
+        distance += distances[current_idx][next_idx]
+        current_idx = next_idx
 
     return distance
 
